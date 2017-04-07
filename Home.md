@@ -12,3 +12,5 @@
 - http://startupmanagement.org/2015/02/15/best-practices-in-transparency-and-reporting-for-cryptocurrency-crowdsales/
 - https://medium.com/iconominet/ico-2-0-what-is-the-ideal-ico-ee9d285a8939
 - https://coincenter.org/wp-content/uploads/2016/01/CoinCenterSecuritiesFramework1.pdf
+
+- https://cse.google.com/cse?cx=000933248691480580078%3A57y4iyinbqe&q=securities+bitcoin&sa=Search#gsc.tab=0&gsc.q=securities%20bitcoin&gsc.page=1
