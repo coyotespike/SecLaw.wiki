@@ -1,4 +1,4 @@
-A very short case from 1946, yet seminal in securities law, providing a simple test to build upon to determine whether an asset qualifies as a security.
+A [very short case from 1946](https://scholar.google.com/scholar_case?case=12975052269830471754&q=sec+v.+howey&hl=en&as_sdt=6,44&as_vis=1), yet seminal in securities law, providing a simple test to build upon to determine whether an asset qualifies as a security.
 
 The Howey Company owned large tracts of citrus groves. They farmed half the groves themselves, and were selling the other half off. The Howey Company also offered farming service contracts.
 
