@@ -1,0 +1,2 @@
+- [Oyez summary](https://www.oyez.org/cases/2003/02-1196)
+- [Full opinion](https://supreme.justia.com/cases/federal/us/540/389/opinion.html)
