@@ -13,7 +13,7 @@ While securities law certainly varies from the US to the EU (to name only two), 
 The overarching rule for securities law can be summarized crudely as "a security is as a security does." If you construct a token sale that behaves as a security (inviting risky behavior from prospective investors), it will be treated as a security regardless of the technical complexity with which you may seek to obfuscate the underlying economic reality. If you construct a token sale that does not behave as a security, you may avoid needless regulation even if your application is financial in nature.
 
 1. Don't call it an ICO.
-2. Issue an app-coin - a token that functions as an intra-platform system resource, like Ether gas. Don't just sell internal tokens.
+2. Issue an app-coin - a token that functions as an intra-platform system resource, like Ether gas. Don't just sell an internal Dogecoin.
 3. Avoid pre-sales and pre-mining. Issue a token that actually functions on a working product.
 4. Seek community governance. The more others must depend on a central promoter, the more likely you are to be issuing a security.
 
