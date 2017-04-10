@@ -20,10 +20,10 @@ There is no reason to distinguish between promises of fixed returns and promises
 ```
 
 ### A few comments
-I think the Court got it right, in this unanimous decision. It's true that the value of the contract didn't rise or fall depending on the vagaries of the stock market. But, to walk through the _Howey_ test, ETS asked for an investment of money into a common enterprise with the expectation of profits depending solely on the efforts of others (remember, ETS, not its customers, was operating these payphones). 
+I think the Court got it right, in this unanimous decision. It's true that the value of the contract didn't rise or fall depending on the vagaries of the stock market, and that the value of the payout didn't rise or fall depending on the management of the company (no dividends), and that these advertisements didn't resemble securities in that way. But, to walk through the _Howey_ test, ETS asked for an investment of money into a common enterprise with the expectation of profits depending solely on the efforts of others (remember, ETS, not its customers, was operating these payphones). 
 
-I'd characterize the Court's focus as _investor risk_. When you invest money into someone else's business, you rely on them to do right by you. You rely on them to fairly represent the value of the business, and to run it well. As a result, someone asking for others' trust and money has to submit to regulation.
+I'd characterize the Court's focus as _investor risk_. When you invest money into someone else's business, you rely on them to do right by you. You rely on them to fairly represent the value of the business, and to run it well.
 
 Quoting _Howey_ again, we're concerned with all of the “countless and variable schemes devised by those who seek the use of the money of others on the promise of profits.”
 
-If there's no reliance on another, then the policy reasons for securities regulation seem not to apply. This concern should be easy for anyone designing a cryptosystem to understand. If you can function as the weak point of a system, then you may raise securities concerns.
+If there's no reliance on another, then the policy reasons for securities regulation seem not to apply. This concern should be easy for anyone designing a cryptosystem to understand.
