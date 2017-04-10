@@ -14,8 +14,8 @@ So, was Howey selling securities? Taking the land sales contract, warranty deed,
 
 The Securities Act doesn't really define a contract. "Form was disregarded for substance and emphasis was placed upon economic reality," which was why investment contracts came to be considered a type of security.
 
-The Court said that "an investment contract for purposes of the Securities Act means a contract, transaction or scheme whereby a person invests his money in a common enterprise and is led to expect profits solely from the efforts of the promoter or a third party." Under this three-part definition (investment, common enterprise, profits from others' efforts), it didn't matter that not all purchasers signed all three contracts, or that the land was valuable in and of itself.
+The Court said that "an investment contract for purposes of the Securities Act means a contract, transaction or scheme whereby a person invests his money in a common enterprise and is led to expect profits solely from the efforts of the promoter or a third party." Under this four-part definition (investment, common enterprise, expectation of profit, efforts of promoter or third party), it didn't matter that not all purchasers signed all three contracts, or that the land was valuable in and of itself.
 
 "The test is whether the scheme involves an investment of money in a common enterprise with profits to come solely from the efforts of others. If that test be satisfied, it is immaterial whether the enterprise is speculative or non-speculative or whether there is a sale of property with or without intrinsic value."
 
-So under the Howey Test, courts should look for three elements, and should more or less ignore what the legal documents are called in favor of underlying economic realities. Clearly a legal realism decision. 
+So under the Howey Test, courts should look for four elements, and should more or less ignore what the legal documents are called in favor of underlying economic realities. Clearly a legal realism decision. 
