@@ -1,11 +1,9 @@
-SEC v. Edwards. What are "profits"?
-Golden v. Garafolo
-SEC v. Eurobond Exchange Ltd.
-SEC v. Continental Commodities Corp.
-Wooldridge Homes, Inc v. Bronze Trees Inc
-Silver Hills Country Club v. Sobieski
-Jet Set Travels Club v. Corporation Com'r
-blue sky laws
+- Golden v. Garafolo
+- SEC v. Eurobond Exchange Ltd.
+- SEC v. Continental Commodities Corp.
+- Wooldridge Homes, Inc v. Bronze Trees Inc
+- Silver Hills Country Club v. Sobieski
+- Jet Set Travels Club v. Corporation Com'r
 
 Most of their recommendations relate to good practices. Practically, the government may be swayed to regulate, or refrain from regulating, a particular area or company based on perceived consumer risk. The fewer bad actors, the lower the likelihood the government will intervene sooner rather than later.
 
