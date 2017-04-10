@@ -14,3 +14,4 @@
 - https://coincenter.org/wp-content/uploads/2016/01/CoinCenterSecuritiesFramework1.pdf
 - [ABA law review search for "securities" and "bitcoin"](https://cse.google.com/cse?cx=000933248691480580078%3A57y4iyinbqe&q=securities+bitcoin&sa=Search#gsc.tab=0&gsc.q=securities%20bitcoin&gsc.page=1)
 - http://www.ejls.eu/15/183UK.htm
+- https://decentralizedlegal.com
