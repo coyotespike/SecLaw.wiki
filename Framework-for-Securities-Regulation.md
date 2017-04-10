@@ -1,4 +1,4 @@
-(Available at)[https://coincenter.org/entry/framework-for-securities-regulation-of-cryptocurrencies]
+[By Peter Van Valkenburgh of Coin Center, available here](https://coincenter.org/entry/framework-for-securities-regulation-of-cryptocurrencies)
 
 This comprehensive look at possible cryptocurrency systems emphasizes that the Howey Test helpfully assesses both the risks and the legality of token issuance. 
 
